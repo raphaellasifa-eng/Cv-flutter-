@@ -19,6 +19,6 @@ Ce dépôt contient le code source de mon application mobile Flutter (**TP2**), 
 ## Capture vidéo de démonstration
 
 > **Démonstration complète (authentification + ajout, consultation, modification et suppression en base de données) :**  
-> [Voir la vidéo de démonstration ici]([COLLE_ICI_LE_LIEN_DE_TA_VIDEO])
+> [Voir la vidéo de démonstration ici]([https://drive.google.com/file/d/1wxrFYyziedER9VR7ef6VOgaZn2pYo7Rc/view?usp=drivesdk])
 
 *(Si tu ajoutes un fichier vidéo directement dans le dépôt ou sur une plateforme comme YouTube / Google Drive, indique ici le lien ou le chemin correspondant.)*
